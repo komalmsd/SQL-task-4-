@@ -51,7 +51,6 @@ FROM students s
 JOIN enrollments e
 ON s.student_id = e.student_id
 GROUP BY s.gender;
-
 SELECT
     c.course_name,
     ROUND(
